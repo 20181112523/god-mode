@@ -1,0 +1,5 @@
+interface:
+  display_name: "GM: Rival (Competitor Attack)"
+  short_description: "Beat my plan in 90 days as smartest rival, then how I block"
+policy:
+  allow_implicit_invocation: false

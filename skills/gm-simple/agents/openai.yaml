@@ -1,0 +1,5 @@
+interface:
+  display_name: "GM: Simple (Explain to 12yo)"
+  short_description: "One everyday example, zero jargon, under 120 words"
+policy:
+  allow_implicit_invocation: false

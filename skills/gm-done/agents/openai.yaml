@@ -1,0 +1,5 @@
+interface:
+  display_name: "GM: Done (Ship Deliverable)"
+  short_description: "Stop advising, output finished ready-to-use work with no blanks"
+policy:
+  allow_implicit_invocation: false

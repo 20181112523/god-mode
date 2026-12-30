@@ -1,0 +1,5 @@
+interface:
+  display_name: "GM: God (Self-Critique)"
+  short_description: "Attack your own answer, fix the worst hole, show final + fix"
+policy:
+  allow_implicit_invocation: false

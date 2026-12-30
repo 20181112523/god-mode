@@ -1,0 +1,11 @@
+{
+  "name": "god-mode-marketplace",
+  "plugins": [
+    {
+      "name": "god-mode",
+      "version": "1.0.0",
+      "description": "Six manual-only response mode switches (gm-god, gm-blunt, gm-proof, gm-rival, gm-simple, gm-done) plus god-mode session activator.",
+      "entry": "."
+    }
+  ]
+}

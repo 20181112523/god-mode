@@ -1,0 +1,5 @@
+interface:
+  display_name: "God Mode (6 Switches)"
+  short_description: "Activate the 6-switch God Mode session for this chat"
+policy:
+  allow_implicit_invocation: false

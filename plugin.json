@@ -1,0 +1,14 @@
+{
+  "name": "god-mode",
+  "displayName": "God Mode (6 Switches)",
+  "version": "1.0.0",
+  "description": "Six manual-only response mode switches (/gm-god, /gm-blunt, /gm-proof, /gm-rival, /gm-simple, /gm-done) plus /god-mode session activator.",
+  "logo": "assets/logo.svg",
+  "homepage": "https://github.com/20181112523/god-mode",
+  "repository": "https://github.com/20181112523/god-mode",
+  "suggestedPrompts": [
+    "/god-mode",
+    "/gm-blunt Review my architecture proposal and tell me the biggest flaw",
+    "/gm-rival Analyze my product launch plan and show how a competitor beats it in 90 days"
+  ]
+}

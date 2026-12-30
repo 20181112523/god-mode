@@ -1,0 +1,5 @@
+interface:
+  display_name: "GM: Proof (Fact-Check)"
+  short_description: "Label every claim [checked], [likely], or [guess] with links"
+policy:
+  allow_implicit_invocation: false

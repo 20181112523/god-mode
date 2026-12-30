@@ -1,0 +1,5 @@
+interface:
+  display_name: "GM: Blunt (Direct Verdict)"
+  short_description: "Drop politeness, verdict in line one, concrete alternative"
+policy:
+  allow_implicit_invocation: false
